@@ -217,6 +217,6 @@ void Board::resetPulseCounter(std::uint8_t input) const {
 	writeCommandByte(I2C_MEM_PULSE_COUNT_RESET, input);
 }
 void Board::resetPulseCounters() const {
-	std::array<std::uint8_t, NumInputs *PulseCountBytes> data{};
+	std::array<std::uint8_t, NumInputs * PulseCountBytes> data{};
 	writeCommandBlock(I2C_MEM_PULSE_COUNT_START, data);
 }

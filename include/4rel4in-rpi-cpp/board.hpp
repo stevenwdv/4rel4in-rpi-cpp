@@ -8,6 +8,8 @@ namespace _detail {
 class FileDescriptor {
 	int file_{-1};
 
+	void close() noexcept;
+
 public:
 	FileDescriptor() noexcept = default;
 	FileDescriptor(int file) noexcept : file_{file} {}
@@ -17,7 +19,6 @@ public:
 	FileDescriptor(const FileDescriptor &) = delete;
 
 	~FileDescriptor() noexcept;
-	void close() noexcept;
 
 	int get() const noexcept { return file_; }
 };

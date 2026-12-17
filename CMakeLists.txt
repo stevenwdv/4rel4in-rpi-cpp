@@ -13,4 +13,5 @@ add_library(4rel4in-rpi-cpp
 )
 target_include_directories(4rel4in-rpi-cpp PRIVATE include/4rel4in-rpi-cpp)
 target_include_directories(4rel4in-rpi-cpp INTERFACE include)
+# Potentially requires e.g. i2c-tools package
 target_link_libraries(4rel4in-rpi-cpp PRIVATE -li2c)
